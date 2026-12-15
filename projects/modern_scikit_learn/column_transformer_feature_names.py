@@ -45,5 +45,5 @@ print('these are the feature names from the first step of the pipeline\n', pipe[
 selection = SelectKBest(chi2, k=4)
 fs_pipe = make_pipeline(ct_concise, selection, logreg)
 fs_pipe.fit(X, y)
-print('list the feature names used in the first 2 steps of the pipeline/n', fs_pipe[0:2].get_feature_names_out())
+print('list the feature names used in the first 2 steps of the pipeline\n', fs_pipe[0:2].get_feature_names_out())
 
