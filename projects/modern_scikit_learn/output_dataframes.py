@@ -18,7 +18,7 @@ print('this is a dense numpy array:\n', ohe_numpy_array.fit_transform(X[['Embark
 
 # now output a pandas df - this configuration can be set per transformer or for ALL transformers
 ohe_pandas_df = OneHotEncoder(sparse_output=False).set_output(transform='pandas')
-print('this is a pandas dataframe:\n', ohe_pandas_df.fit_transform(X[['Embarked', 'Sex']]))
+print('this is a pandas dataframe for just this transformer:\n', ohe_pandas_df.fit_transform(X[['Embarked', 'Sex']]))
 
 # set the pandas df output globally
 set_config(transform_output='pandas')
