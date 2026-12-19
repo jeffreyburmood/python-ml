@@ -47,6 +47,6 @@ print('this will handle the unknown category\n', ohe_max_ignore.transform(X_new)
 # second handle unknown as infrequent
 ohe_max_inf = OneHotEncoder(sparse_output=False, max_categories=5, handle_unknown='infrequent_if_exist')
 ohe_max_inf.fit_transform(X)
-print('this will handle the unknown category\n', ohe_max_inf.transform(X_new))
+print('this will handle the unknown category as an infrequent category\n', ohe_max_inf.transform(X_new))
 
 
